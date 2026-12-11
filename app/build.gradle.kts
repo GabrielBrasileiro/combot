@@ -7,7 +7,11 @@ plugins {
 
 android {
     namespace = "br.com.gabrielbrasileiro.sample"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "br.com.gabrielbrasileiro.sample"
