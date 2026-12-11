@@ -14,7 +14,11 @@ version = "1.1.0"
 
 android {
     namespace = "br.com.gabrielbrasileiro.combot"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         minSdk = 24
